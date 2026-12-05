@@ -60,6 +60,9 @@
       autosuggestion.enable = true;
       historySubstringSearch.enable = true;
       syntaxHighlighting.enable= true;
+      sessionVariables = {
+        GLAMOUR_STYLE = "dark";
+      };
       shellAliases = {
         g = "git";
         gs = "git status";

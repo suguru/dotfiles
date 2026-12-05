@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=https://devenv.sh/devenv.user.schema.json
+version: 1
+shell:
+  prompt_prefix: false
+tui:
+  viewport: top
+  theme:
+    preset: devenv
+    palette:
+      profile: "#cba6f7"
+      surface: ansi:236
+    styles:
+      statusline:
+        background: surface
+      statusline.profiles:
+        foreground: profile
+        modifiers: [bold]
+  statusline:
+    position: inline
+    layouts:
+      main:
+        left: [profiles, summary]
+        center: [project]
+        right: [elapsed, key_hints]
+    components:
+      profiles:
+        format: "profile {profiles}"
+        compact_format: "{profiles}"
+        priority: 90
+      elapsed:
+        format: "elapsed {elapsed}"
+        compact_format: "{elapsed}"
+        priority: 20
+        overflow: hide
