@@ -117,7 +117,7 @@
       initLua = builtins.readFile ./lazyvim.lua;
       extraPackages = [
         pkgs.fd
-	pkgs.tree-sitter
+        pkgs.tree-sitter
       ];
     };
     nh = {
