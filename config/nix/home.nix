@@ -23,6 +23,7 @@
       lazydocker
       worktrunk
       mise
+      colima
       devenv
       zed-editor
     ];
